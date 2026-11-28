@@ -62,7 +62,8 @@
      "id": "s30",
      "n": "Pack of 30 Stickers",
      "d": [
-      "Pack of 30 Stickers"
+      "Pack of 30 Stickers",
+      "All Stickers are Rare and Old"
      ],
      "dl": "3 to 4 hours after logging in your account",
      "b": 40,
@@ -72,7 +73,8 @@
      "id": "s60",
      "n": "Pack of 60 Stickers",
      "d": [
-      "Pack of 60 Stickers"
+      "Pack of 60 Stickers",
+      "All Stickers are Rare and Old"
      ],
      "dl": "3 to 4 hours after logging in your account",
      "b": 70,
@@ -82,7 +84,8 @@
      "id": "s99",
      "n": "Pack of 99 Stickers",
      "d": [
-      "Pack of 99 Stickers"
+      "Pack of 99 Stickers",
+      "All Stickers are Rare and Old"
      ],
      "dl": "3 to 4 hours after logging in your account",
      "b": 100,
@@ -140,16 +143,6 @@
      "p": 56
     },
     {
-     "id": "up",
-     "n": "Upgrade Factories, Trains, Icelands",
-     "d": [
-      "Upgrade all available Factories, Trains and Icelands to Max Level"
-     ],
-     "dl": "3 to 4 hours after logging in your account",
-     "b": 150,
-     "p": 156
-    },
-    {
      "id": "mk",
      "n": "Market Slots",
      "d": [
@@ -181,6 +174,16 @@
      "dl": "3 to 4 hours after logging in your account",
      "b": 20,
      "p": 26
+    },
+    {
+     "id": "up",
+     "n": "Upgrade Factories, Trains, Icelands",
+     "d": [
+      "Upgrade all available Factories, Trains and Icelands to Max Level"
+     ],
+     "dl": "3 to 4 hours after logging in your account",
+     "b": 150,
+     "p": 156
     },
     {
      "id": "skin",
