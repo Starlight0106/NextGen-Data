@@ -240,8 +240,8 @@
     20
    ]
   ],
-  "cap": 30,
-  "dealCap": 0,
+  "cap": 5,
+  "dealCap": 25,
   "dealShare": 30
  },
  "shop": {
