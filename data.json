@@ -256,7 +256,11 @@
   ],
   "cap": 20,
   "dealCap": 30,
-  "dealShare": 50
+  "dealShare": 50,
+  "vip": {
+   "pct": 10,
+   "label": "VIP Extra Discount"
+  }
  },
  "shop": {
   "ig": "nextgen_gaming.01",
