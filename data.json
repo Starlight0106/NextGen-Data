@@ -94,7 +94,7 @@
    ]
   },
   {
-   "t": "Important Items",
+   "t": "Most Used Items",
    "n": "🛑 Town Login required to add these to your account",
    "ok": 0,
    "deal": 0,
@@ -102,19 +102,19 @@
    "items": [
     {
      "id": "coin",
-     "n": "500K Coins Bundle",
+     "n": "150K Coins Bundle",
      "d": [
-      "500K Coins Bundle"
+      "150K Coins Bundle"
      ],
      "dl": "3 to 4 hours after logging in your account",
-     "b": 40,
-     "p": 46
+     "b": 10,
+     "p": 16
     },
     {
      "id": "m3",
-     "n": "All Match-3 Boosters Bundle",
+     "n": "Match-3 Boosters Bundle",
      "d": [
-      "All Boosters Bundle",
+      "All-in-One Boosters Bundle",
       "Quantity: 100 each"
      ],
      "dl": "3 to 4 hours after logging in your account",
@@ -123,9 +123,9 @@
     },
     {
      "id": "mine",
-     "n": "All Mine Tools Bundle",
+     "n": "Mine Tools Bundle",
      "d": [
-      "All Tools Bundle",
+      "All-in-One Tools Bundle",
       "Quantity: 300 each"
      ],
      "dl": "3 to 4 hours after logging in your account",
@@ -134,9 +134,10 @@
     },
     {
      "id": "burn",
-     "n": "5K Burn Capacity",
+     "n": "Burn Upgrade Coupons 50×",
      "d": [
-      "5K Burn Capacity"
+      "Burn Capacity Increase Coupons",
+      "Quantity: 50×"
      ],
      "dl": "3 to 4 hours after logging in your account",
      "b": 50,
@@ -146,8 +147,8 @@
      "id": "mk",
      "n": "Market Slots",
      "d": [
-      "Adding slots in Market",
-      "Quantity: 100 boxes"
+      "Adding Slot's in Market",
+      "Quantity: 100 Boxes"
      ],
      "dl": "3 to 4 hours after logging in your account",
      "b": 30,
@@ -157,7 +158,9 @@
      "id": "rf",
      "n": "Red Filling Coupons x1000",
      "d": [
-      "Fill any help, or fill your train carts and airplane carts",
+      "Fill Any Help",
+      "Fill Your Train Cart's",
+      "Airplane Cart's",
       "Quantity: 1000"
      ],
      "dl": "3 to 4 hours after logging in your account",
@@ -168,7 +171,7 @@
      "id": "land",
      "n": "Land Expansion Coupons x10",
      "d": [
-      "To unlock your land",
+      "To Unlock Your Land Area",
       "Quantity: 10"
      ],
      "dl": "3 to 4 hours after logging in your account",
@@ -179,7 +182,7 @@
      "id": "up",
      "n": "Upgrade Factories, Trains, Icelands",
      "d": [
-      "Upgrade all available Factories, Trains and Icelands to Max Level"
+      "Upgrade all Available Factories, Trains and Iceland's to Max Level"
      ],
      "dl": "3 to 4 hours after logging in your account",
      "b": 150,
@@ -187,9 +190,10 @@
     },
     {
      "id": "skin",
-     "n": "All Skins Unlock",
+     "n": "Skins Unlock",
      "d": [
-      "All available skins unlocked on your town",
+      "All Available Skin's Unlocked",
+      "On Your Town Rare and Old",
       "Airplane, Helicopter, Trains, Iceland, Animals"
      ],
      "dl": "3 to 4 hours after logging in your account",
