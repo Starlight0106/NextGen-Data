@@ -2,7 +2,7 @@
  "groups": [
   {
    "t": "Mega Deals",
-   "n": "✅ No Town Login required for Deals 1, 2 and 3",
+   "n": "✅ No Town Login Required For Deals 1, 2 And 3",
    "ok": 1,
    "deal": 1,
    "login": 0,
@@ -17,7 +17,7 @@
       "Boosters 210",
       "Materials 63"
      ],
-     "dl": "Instant after payment",
+     "dl": "Instant After Payment ",
      "b": 30,
      "p": 36
     },
@@ -31,7 +31,7 @@
       "Boosters 420",
       "Materials 126"
      ],
-     "dl": "Instant after payment",
+     "dl": "Instant After Payment ",
      "b": 54,
      "p": 60
     },
@@ -45,7 +45,7 @@
       "Boosters 840",
       "Materials 252"
      ],
-     "dl": "Instant after payment",
+     "dl": "Instant After Payment ",
      "b": 100,
      "p": 106
     }
@@ -60,9 +60,9 @@
    "items": [
     {
      "id": "s30",
-     "n": "Pack of 30 Stickers",
+     "n": "Pack of 30 Sticker's ",
      "d": [
-      "Pack of 30 Stickers",
+      "Pack of 30 Sticker's",
       "All Stickers are Rare and Old"
      ],
      "dl": "3 to 4 hours after logging in your account",
@@ -71,9 +71,9 @@
     },
     {
      "id": "s60",
-     "n": "Pack of 60 Stickers",
+     "n": "Pack of 60 Sticker's ",
      "d": [
-      "Pack of 60 Stickers",
+      "Pack of 60 Sticker's",
       "All Stickers are Rare and Old"
      ],
      "dl": "3 to 4 hours after logging in your account",
@@ -82,9 +82,9 @@
     },
     {
      "id": "s99",
-     "n": "Pack of 99 Stickers",
+     "n": "Pack of 99 Sticker's ",
      "d": [
-      "Pack of 99 Stickers",
+      "Pack of 99 Sticker's",
       "All Stickers are Rare and Old"
      ],
      "dl": "3 to 4 hours after logging in your account",
@@ -94,7 +94,7 @@
    ]
   },
   {
-   "t": "Most Used Items",
+   "t": "Most Used Item's ",
    "n": "🛑 Town Login required to add these to your account",
    "ok": 0,
    "deal": 0,
@@ -102,9 +102,9 @@
    "items": [
     {
      "id": "coin",
-     "n": "150K Coins Bundle",
+     "n": "150K Coin's Bundle",
      "d": [
-      "150K Coins Bundle"
+      "150K Coin's Bundle"
      ],
      "dl": "3 to 4 hours after logging in your account",
      "b": 10,
@@ -115,7 +115,7 @@
      "n": "Match-3 Boosters Bundle",
      "d": [
       "All-in-One Boosters Bundle",
-      "Quantity: 100 each"
+      "Quantity: 100 Each"
      ],
      "dl": "3 to 4 hours after logging in your account",
      "b": 25,
@@ -126,7 +126,7 @@
      "n": "Mine Tools Bundle",
      "d": [
       "All-in-One Tools Bundle",
-      "Quantity: 300 each"
+      "Quantity: 300 Each"
      ],
      "dl": "3 to 4 hours after logging in your account",
      "b": 30,
@@ -134,10 +134,10 @@
     },
     {
      "id": "burn",
-     "n": "Burn Upgrade Coupons 50×",
+     "n": "Burn Upgrade Coupons ×50",
      "d": [
       "Burn Capacity Increase Coupons",
-      "Quantity: 50×"
+      "Quantity: 50"
      ],
      "dl": "3 to 4 hours after logging in your account",
      "b": 50,
@@ -145,7 +145,7 @@
     },
     {
      "id": "mk",
-     "n": "Market Slots",
+     "n": "Market Slot's ",
      "d": [
       "Adding Slot's in Market",
       "Quantity: 100 Boxes"
