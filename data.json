@@ -240,9 +240,9 @@
     20
    ]
   ],
-  "cap": 5,
-  "dealCap": 25,
-  "dealShare": 30
+  "cap": 20,
+  "dealCap": 30,
+  "dealShare": 50
  },
  "shop": {
   "ig": "nextgen_gaming.01",
