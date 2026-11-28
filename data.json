@@ -2,14 +2,28 @@
  "groups": [
   {
    "t": "Mega Deals",
-   "n": "✅ No Town Login Required For Deals 1, 2 And 3",
+   "n": "✅ No Town Login Required For Deals 1, 2, 3 And 4",
    "ok": 1,
    "deal": 1,
    "login": 0,
    "items": [
     {
-     "id": "d1",
+     "id": "iqu6qcd",
      "n": "Deal 1",
+     "d": [
+      "Red Filling Coupons __ 55",
+      "Dealer Coupons __ 28",
+      "T-Cash __ 62K",
+      "Boosters __ 120",
+      "Materials __ 36"
+     ],
+     "dl": "Instant After Payment",
+     "b": 19,
+     "p": 25
+    },
+    {
+     "id": "d1",
+     "n": "Deal 2",
      "d": [
       "Red Filling Coupons 96",
       "Dealer Coupons 49",
@@ -23,7 +37,7 @@
     },
     {
      "id": "d2",
-     "n": "Deal 2",
+     "n": "Deal 3",
      "d": [
       "Red Filling Coupons 192",
       "Dealer Coupons 98",
@@ -37,7 +51,7 @@
     },
     {
      "id": "d3",
-     "n": "Deal 3",
+     "n": "Deal 4",
      "d": [
       "Red Filling Coupons 384",
       "Dealer Coupons 196",
