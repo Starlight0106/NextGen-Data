@@ -1,0 +1,236 @@
+{
+ "groups": [
+  {
+   "t": "Mega Deals",
+   "n": "✅ No Town Login required for Deals 1, 2 and 3",
+   "ok": 1,
+   "deal": 1,
+   "login": 0,
+   "items": [
+    {
+     "id": "d1",
+     "n": "Deal 1",
+     "d": [
+      "Red Filling Coupons 96",
+      "Dealer Coupons 49",
+      "T-Cash 100K + 8,500",
+      "Boosters 210",
+      "Materials 63"
+     ],
+     "dl": "Instant after payment",
+     "b": 30,
+     "p": 36
+    },
+    {
+     "id": "d2",
+     "n": "Deal 2",
+     "d": [
+      "Red Filling Coupons 192",
+      "Dealer Coupons 98",
+      "T-Cash 200K + 17K",
+      "Boosters 420",
+      "Materials 126"
+     ],
+     "dl": "Instant after payment",
+     "b": 54,
+     "p": 60
+    },
+    {
+     "id": "d3",
+     "n": "Deal 3",
+     "d": [
+      "Red Filling Coupons 384",
+      "Dealer Coupons 196",
+      "T-Cash 400K + 34K",
+      "Boosters 840",
+      "Materials 252"
+     ],
+     "dl": "Instant after payment",
+     "b": 100,
+     "p": 106
+    }
+   ]
+  },
+  {
+   "t": "Stickers Bundle",
+   "n": "🛑 Town Login required to add these to your account",
+   "ok": 0,
+   "deal": 0,
+   "login": 1,
+   "items": [
+    {
+     "id": "s30",
+     "n": "Pack of 30 Stickers",
+     "d": [
+      "Pack of 30 Stickers"
+     ],
+     "dl": "3 to 4 hours after logging in your account",
+     "b": 40,
+     "p": 46
+    },
+    {
+     "id": "s60",
+     "n": "Pack of 60 Stickers",
+     "d": [
+      "Pack of 60 Stickers"
+     ],
+     "dl": "3 to 4 hours after logging in your account",
+     "b": 70,
+     "p": 76
+    },
+    {
+     "id": "s99",
+     "n": "Pack of 99 Stickers",
+     "d": [
+      "Pack of 99 Stickers"
+     ],
+     "dl": "3 to 4 hours after logging in your account",
+     "b": 100,
+     "p": 106
+    }
+   ]
+  },
+  {
+   "t": "Important Items",
+   "n": "🛑 Town Login required to add these to your account",
+   "ok": 0,
+   "deal": 0,
+   "login": 1,
+   "items": [
+    {
+     "id": "coin",
+     "n": "500K Coins Bundle",
+     "d": [
+      "500K Coins Bundle"
+     ],
+     "dl": "3 to 4 hours after logging in your account",
+     "b": 40,
+     "p": 46
+    },
+    {
+     "id": "m3",
+     "n": "All Match-3 Boosters Bundle",
+     "d": [
+      "All Boosters Bundle",
+      "Quantity: 100 each"
+     ],
+     "dl": "3 to 4 hours after logging in your account",
+     "b": 25,
+     "p": 31
+    },
+    {
+     "id": "mine",
+     "n": "All Mine Tools Bundle",
+     "d": [
+      "All Tools Bundle",
+      "Quantity: 300 each"
+     ],
+     "dl": "3 to 4 hours after logging in your account",
+     "b": 30,
+     "p": 36
+    },
+    {
+     "id": "burn",
+     "n": "5K Burn Capacity",
+     "d": [
+      "5K Burn Capacity"
+     ],
+     "dl": "3 to 4 hours after logging in your account",
+     "b": 50,
+     "p": 56
+    },
+    {
+     "id": "up",
+     "n": "Upgrade Factories, Trains, Icelands",
+     "d": [
+      "Upgrade all available Factories, Trains and Icelands to Max Level"
+     ],
+     "dl": "3 to 4 hours after logging in your account",
+     "b": 150,
+     "p": 156
+    },
+    {
+     "id": "mk",
+     "n": "Market Slots",
+     "d": [
+      "Adding slots in Market",
+      "Quantity: 100 boxes"
+     ],
+     "dl": "3 to 4 hours after logging in your account",
+     "b": 30,
+     "p": 36
+    },
+    {
+     "id": "rf",
+     "n": "Red Filling Coupons x1000",
+     "d": [
+      "Fill any help, or fill your train carts and airplane carts",
+      "Quantity: 1000"
+     ],
+     "dl": "3 to 4 hours after logging in your account",
+     "b": 40,
+     "p": 46
+    },
+    {
+     "id": "land",
+     "n": "Land Expansion Coupons x10",
+     "d": [
+      "To unlock your land",
+      "Quantity: 10"
+     ],
+     "dl": "3 to 4 hours after logging in your account",
+     "b": 20,
+     "p": 26
+    },
+    {
+     "id": "skin",
+     "n": "All Skins Unlock",
+     "d": [
+      "All available skins unlocked on your town",
+      "Airplane, Helicopter, Trains, Iceland, Animals"
+     ],
+     "dl": "3 to 4 hours after logging in your account",
+     "b": 150,
+     "p": 156
+    }
+   ]
+  }
+ ],
+ "disc": {
+  "tiers": [
+   [
+    50,
+    5
+   ],
+   [
+    100,
+    8
+   ],
+   [
+    200,
+    12
+   ],
+   [
+    350,
+    15
+   ]
+  ],
+  "bonus": [
+   [
+    3,
+    2
+   ],
+   [
+    5,
+    4
+   ]
+  ],
+  "cap": 20,
+  "dealCap": 10,
+  "dealShare": 50
+ },
+ "shop": {
+  "ig": "nextgen_gaming.01",
+  "email": "CortexNova.ai@gmail.com"
+ }
+}
