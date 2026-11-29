@@ -258,7 +258,7 @@
   "dealCap": 30,
   "dealShare": 50,
   "vip": {
-   "pct": 10,
+   "pct": 0,
    "label": "VIP Extra Discount"
   }
  },
