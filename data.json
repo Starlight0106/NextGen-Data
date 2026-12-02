@@ -2,10 +2,10 @@
  "groups": [
   {
    "t": "Mega Deals",
-   "n": "✅ No Town Login Required For Deals 1, 2, 3 And 4",
-   "ok": 1,
+   "n": "🛑 Town Login required to add these to your account",
+   "ok": 0,
    "deal": 1,
-   "login": 0,
+   "login": 1,
    "items": [
     {
      "id": "iqu6qcd",
@@ -254,9 +254,9 @@
     20
    ]
   ],
-  "cap": 20,
+  "cap": 10,
   "dealCap": 30,
-  "dealShare": 50,
+  "dealShare": 40,
   "vip": {
    "pct": 0,
    "label": "VIP Extra Discount"
